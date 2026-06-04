@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio profesional - Técnico en Desarrollo de Software" />
+  <title>Dev Portfolio | Técnico en Desarrollo de Software</title>
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) + Outfit (accent) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Dev<span class="logo-accent">Portfolio</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#hoja-de-vida" class="nav-link">Hoja de Vida</a>
+        <a href="#experiencia" class="nav-link">Experiencia</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#proyecciones" class="nav-link">Proyecciones</a>
+        <a href="#contacto" class="nav-link nav-cta">Contacto</a>
+      </nav>
+
+      <!-- Hamburger button -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Menú móvil">
+      <a href="#inicio" class="mobile-link">Inicio</a>
+      <a href="#hoja-de-vida" class="mobile-link">Hoja de Vida</a>
+      <a href="#experiencia" class="mobile-link">Experiencia</a>
+      <a href="#habilidades" class="mobile-link">Habilidades</a>
+      <a href="#proyecciones" class="mobile-link">Proyecciones</a>
+      <a href="#contacto" class="mobile-link">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="inicio" class="hero">
+      <!-- Decorative background shapes -->
+      <div class="hero-blob hero-blob--1" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob--2" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <!-- Photo -->
+        <div class="hero-photo-wrapper reveal">
+          <div class="hero-photo">
+            <img src="img\Foto de perfil.jpeg" alt="Foto profesional de Tu Nombre" />
+          </div>
+          <div class="hero-photo-ring" aria-hidden="true"></div>
+          <div class="hero-status">
+            <span class="status-dot"></span> Disponible para trabajar
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="hero-text reveal reveal--delay-1">
+          <p class="hero-greeting">Hola, soy</p>
+          <h1 class="hero-name">GUILLER SEBASTIAN<br /><span class="hero-name-accent">LASSO RENDON</span></h1>
+          <p class="hero-role">
+            <span class="role-tag">Técnico en Desarrollo de Software</span>
+          </p>
+          <p class="hero-description">
+            Apasionado por construir soluciones digitales innovadoras. Me especializo en el desarrollo web y de aplicaciones, buscando siempre las mejores prácticas para crear experiencias de usuario que impacten positivamente.
+          </p>
+          <div class="hero-actions">
+            <a href="#habilidades" class="btn btn--primary">
+              <i class="fa-solid fa-code"></i> Ver Portafolio
+            </a>
+            <a href="#contacto" class="btn btn--outline">
+              <i class="fa-solid fa-envelope"></i> Contactar
+            </a>
+          </div>
+          <!-- Quick stats -->
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Proyectos</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Años de estudio</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-number">1+</span>
+              <span class="stat-label">Tecnologías</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#hoja-de-vida" class="scroll-indicator" aria-label="Ir a Hoja de Vida">
+        <span>Scroll</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ========== HOJA DE VIDA ========== -->
+    <section id="hoja-de-vida" class="section hoja">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 — Sobre mí</span>
+          <h2 class="section-title">Hoja de Vida</h2>
+          <p class="section-subtitle">Conoce mi trayectoria académica y personal</p>
+        </div>
+
+        <div class="hoja-grid">
+          <!-- Personal info card -->
+          <div class="hoja-card reveal">
+            <div class="card-icon-wrap">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h3 class="card-title">Información Personal</h3>
+            <ul class="info-list">
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Sevilla Valle del Cauca, Colombia</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <span>+57 323 811 7138</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <span>sebastianlassosevilla19@email.com</span>
+              </li>
+              <li>
+                <i class="fa-brands fa-linkedin"></i>
+                <span>linkedin.com/in/Sebastian Lasso</span>
+              </li>
+              <li>
+                <i class="fa-brands fa-github"></i>
+                <span>github.com/guiller.lasso@correounivalle.edu.co</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Formación -->
+          <div class="hoja-card reveal reveal--delay-1">
+            <div class="card-icon-wrap">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3 class="card-title">Formación Académica</h3>
+            <div class="timeline-mini">
+              <div class="timeline-mini-item">
+                <span class="timeline-mini-year">2026</span>
+                <h4>Técnico en Desarrollo de Software</h4>
+                <p>Univeridad del Valle / Colombia</p>
+              </div>
+              <div class="timeline-mini-item">
+                <span class="timeline-mini-year">2023</span>
+                <h4>Bachiller Académico</h4>
+                <p>Colegio General Santander / Sevilla Valle</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificaciones -->
+          <div class="hoja-card reveal reveal--delay-2">
+            <div class="card-icon-wrap">
+              <i class="fa-solid fa-certificate"></i>
+            </div>
+            <div class="card-title-wrapper">
+              <h3 class="card-title">Certificaciones</h3>
+              <button class="btn-download-certs" id="downloadCertsBtn" title="Ver mis certificados">
+                <i class="fa-solid fa-eye"></i>
+              </button>
+            </div>
+            <div class="cert-list">
+              <div class="cert-item">
+                <span class="cert-badge">2026</span>
+                <div>
+                  <strong>Aws Cloud Essentials</strong>
+                  <small>Amazon Web Services / Amazon</small>
+                </div>
+              </div>
+              <div class="cert-item">
+                <span class="cert-badge">2024</span>
+                <div>
+                  <strong>Marketing Digital</strong>
+                  <small>Google fundamentals / Google</small>
+                </div>
+              </div>
+              <div class="cert-item">
+                <span class="cert-badge">2024</span>
+                <div>
+                  <strong>Google Analytics</strong>
+                  <small>Google Fundamentals / Google</small>
+                </div>
+              </div>
+              <div class="cert-item">
+                <span class="cert-badge">2023</span>
+                <div>
+                  <strong>Asistencia Administrativa</strong>
+                  <small>SENA / Colombia</small>
+                </div>
+              </div>
+            </div>
+          </div>
+    <!-- ========== EXPERIENCIA ========== -->
+    <section id="experiencia" class="section experiencia">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 — Trayectoria</span>
+          <h2 class="section-title">Experiencia</h2>
+          <p class="section-subtitle">Proyectos y experiencias que han formado mi perfil</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-year">2025</span>
+                <span class="timeline-type">Proyecto</span>
+              </div>
+              <h3>Sistema de Gestión de experiencias cafeteras</h3>
+              <p class="timeline-org">Proyecto de software — Técnico en Desarrollo</p>
+              <p class="timeline-desc">
+                Desarrollo de aplicación web para gestión de experiencias turisticas.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">python</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item reveal reveal--delay-1">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-year">2025</span>
+                <span class="timeline-type">Proyecto</span>
+              </div>
+              <h3>Sistema de biblioteca </h3>
+              <p class="timeline-org">Proyecto de software — Técnico en Desarrollo</p>
+              <p class="timeline-desc">
+                Desarrollo de un sistema bibliotecario con python.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">mysql</span>
+                <span class="tech-tag">python</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item reveal reveal--delay-2">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-year">2023</span>
+                <span class="timeline-type">Proyecto Personal</span>
+              </div>
+              <h3>Aplicación de Lista de Tareas</h3>
+              <p class="timeline-org">Proyecto Personal — GitHub</p>
+              <p class="timeline-desc">
+                App de productividad con almacenamiento local, filtros por prioridad, modo oscuro y diseño responsive. Primer proyecto completo publicado con GitHub Pages.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">LocalStorage</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="timeline-item reveal reveal--delay-3">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-year">2024</span>
+                <span class="timeline-type">Formación</span>
+              </div>
+              <h3>Inicio en Programación</h3>
+              <p class="timeline-org">Univeridad del Valle / Colombia</arep>
+              <p class="timeline-desc">
+                Primer acercamiento formal a la programación. Aprendizaje de lógica algorítmica, estructuras de datos básicas y fundamentos en programacion con python.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Algoritmia</span>
+                <span class="tech-tag">Python básico</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HABILIDADES ========== -->
+    <section id="habilidades" class="section habilidades">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 — Competencias</span>
+          <h2 class="section-title">Habilidades</h2>
+          <p class="section-subtitle">Stack tecnológico y competencias profesionales</p>
+        </div>
+
+        <div class="skills-layout">
+          <!-- Skills bars -->
+          <div class="skills-bars reveal">
+            <h3 class="skills-group-title">Desarrollo Técnico</h3>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>HTML5 &amp; CSS3</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="90" style="--skill-width: 90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>JavaScript</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="75" style="--skill-width: 75%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>Python</span>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="70" style="--skill-width: 70%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>SQL / Bases de Datos</span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="65" style="--skill-width: 65%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>Git &amp; GitHub</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="80" style="--skill-width: 80%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>React (en aprendizaje)</span>
+                <span class="skill-pct">40%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="40" style="--skill-width: 40%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft skills + Tools -->
+          <div class="skills-right">
+            <div class="reveal reveal--delay-1">
+              <h3 class="skills-group-title">Herramientas &amp; Entorno</h3>
+              <div class="tools-grid">
+                <div class="tool-chip"><i class="fa-brands fa-html5"></i> HTML5</div>
+                <div class="tool-chip"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+                <div class="tool-chip"><i class="fa-brands fa-js"></i> JavaScript</div>
+                <div class="tool-chip"><i class="fa-brands fa-python"></i> Python</div>
+                <div class="tool-chip"><i class="fa-brands fa-git-alt"></i> Git</div>
+                <div class="tool-chip"><i class="fa-brands fa-github"></i> GitHub</div>
+                <div class="tool-chip"><i class="fa-solid fa-database"></i> MySQL</div>
+                <div class="tool-chip"><i class="fa-solid fa-code"></i> VS Code</div>
+                <div class="tool-chip"><i class="fa-brands fa-figma"></i> Figma</div>
+                <div class="tool-chip"><i class="fa-solid fa-terminal"></i> CLI</div>
+              </div>
+            </div>
+
+            <div class="reveal reveal--delay-2">
+              <h3 class="skills-group-title" style="margin-top: 2rem;">Habilidades Blandas</h3>
+              <div class="soft-skills">
+                <div class="soft-skill">
+                  <i class="fa-solid fa-lightbulb"></i>
+                  <span>Pensamiento analítico</span>
+                </div>
+                <div class="soft-skill">
+                  <i class="fa-solid fa-users"></i>
+                  <span>Trabajo en equipo</span>
+                </div>
+                <div class="soft-skill">
+                  <i class="fa-solid fa-rocket"></i>
+                  <span>Aprendizaje continuo</span>
+                </div>
+                <div class="soft-skill">
+                  <i class="fa-solid fa-comments"></i>
+                  <span>Comunicación efectiva</span>
+                </div>
+                <div class="soft-skill">
+                  <i class="fa-solid fa-puzzle-piece"></i>
+                  <span>Resolución de problemas</span>
+                </div>
+                <div class="soft-skill">
+                  <i class="fa-solid fa-clock"></i>
+                  <span>Gestión del tiempo</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROYECCIONES ========== -->
+    <section id="proyecciones" class="section proyecciones">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 — Visión</span>
+          <h2 class="section-title">Proyecciones Profesionales</h2>
+          <p class="section-subtitle">Metas y objetivos que guían mi desarrollo</p>
+        </div>
+
+        <!-- Quote hero -->
+        <blockquote class="proyecciones-quote reveal">
+          <i class="fa-solid fa-quote-left" aria-hidden="true"></i>
+          <p>"El código que escribo hoy es el puente entre los problemas de hoy y las soluciones del futuro."</p>
+        </blockquote>
+
+        <div class="proyecciones-grid">
+          <div class="proyeccion-card reveal">
+            <div class="proyeccion-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <span class="proyeccion-term">Corto plazo</span>
+            <h3>Especialización Frontend</h3>
+            <p>Dominar React.js y frameworks modernos para desarrollar interfaces de usuario complejas y de alto rendimiento que impacten positivamente la experiencia del usuario.</p>
+          </div>
+
+          <div class="proyeccion-card reveal reveal--delay-1">
+            <div class="proyeccion-icon">
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <span class="proyeccion-term">Mediano plazo</span>
+            <h3>Desarrollo Full Stack</h3>
+            <p>Consolidar habilidades backend con Node.js y bases de datos relacionales para convertirme en un desarrollador full stack capaz de liderar proyectos de inicio a fin.</p>
+          </div>
+
+          <div class="proyeccion-card reveal reveal--delay-2">
+            <div class="proyeccion-icon">
+              <i class="fa-solid fa-cloud"></i>
+            </div>
+            <span class="proyeccion-term">Largo plazo</span>
+            <h3>Arquitectura &amp; Cloud</h3>
+            <p>Especializarme en arquitecturas cloud (AWS / Azure) y DevOps para diseñar sistemas escalables, resilientes y de nivel empresarial que resuelvan problemas reales.</p>
+          </div>
+
+          <div class="proyeccion-card reveal reveal--delay-3">
+            <div class="proyeccion-icon">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <span class="proyeccion-term">Visión personal</span>
+            <h3>Impacto Social</h3>
+            <p>Contribuir al desarrollo tecnológico de mi región, creando soluciones que democraticen el acceso a la tecnología y transformen la vida de comunidades locales.</p>
+          </div>
+        </div>
+
+        <!-- Progress roadmap -->
+        <div class="roadmap reveal">
+          <h3 class="roadmap-title">Mi hoja de ruta tecnológica</h3>
+          <div class="roadmap-track">
+            <div class="roadmap-step roadmap-step--done">
+              <div class="rs-dot"><i class="fa-solid fa-check"></i></div>
+              <span>HTML &amp; CSS</span>
+            </div>
+            <div class="roadmap-step roadmap-step--done">
+              <div class="rs-dot"><i class="fa-solid fa-check"></i></div>
+              <span>JavaScript</span>
+            </div>
+            <div class="roadmap-step roadmap-step--done">
+              <div class="rs-dot"><i class="fa-solid fa-check"></i></div>
+              <span>Python</span>
+            </div>
+            <div class="roadmap-step roadmap-step--active">
+              <div class="rs-dot"><i class="fa-solid fa-code"></i></div>
+              <span>React.js</span>
+            </div>
+            <div class="roadmap-step">
+              <div class="rs-dot"><i class="fa-solid fa-circle"></i></div>
+              <span>Node.js</span>
+            </div>
+            <div class="roadmap-step">
+              <div class="rs-dot"><i class="fa-solid fa-circle"></i></div>
+              <span>Cloud AWS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <!-- ========== MODAL DE CERTIFICADOS ========== -->
+  <div id="certModal" class="cert-modal">
+    <div class="cert-modal-overlay" id="certModalOverlay"></div>
+    <div class="cert-modal-content">
+      <div class="cert-modal-header">
+        <h2>Mis Certificaciones</h2>
+        <button class="cert-modal-close" id="certModalClose">
+          <i class="fa-solid fa-times"></i>
+        </button>
+      </div>
+      <div class="cert-modal-body">
+        <!-- Upload section -->
+        <div class="cert-upload-section">
+          <label class="cert-upload-label" for="certFileInput">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <span>Arrastra certificados aquí o haz clic para seleccionar</span>
+            <small>Soporta: JPG, PNG, PDF</small>
+          </label>
+          <input type="file" id="certFileInput" multiple accept=".jpg,.jpeg,.png,.pdf" style="display: none;">
+        </div>
+
+        <!-- Carousel section -->
+        <div class="cert-carousel" id="certCarouselSection" style="display: none;">
+          <div class="cert-slides" id="certSlides"></div>
+          <button class="cert-nav cert-nav-prev" id="certNavPrev">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button class="cert-nav cert-nav-next" id="certNavNext">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+          <div class="cert-indicators" id="certIndicators"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER / CONTACTO ========== -->
+  <footer id="contacto" class="footer">
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,0 L0,0 Z" fill="var(--white)"/>
+      </svg>
+    </div>
+
+    <div class="footer-container">
+      <!-- Left: branding -->
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>Dev<span class="logo-accent">Portfolio</span><span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-tagline">Técnico en Desarrollo de Software<br />construyendo el futuro digital.</p>
+        <div class="footer-avatar">
+          <img src="img\Foto de perfil.jpeg" alt="Logo personal Tu Nombre" />
+        </div>
+      </div>
+
+      <!-- Center: contact info -->
+      <div class="footer-contact">
+        <h3 class="footer-section-title">Contacto</h3>
+        <ul class="footer-info">
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:tunombre@email.com">sebastianlassosevilla19@gmail.com</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+573000000000">+57 323 811 7138</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Sevilla, Valle del Cauca, Colombia</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right: social -->
+      <div class="footer-social-wrap">
+        <h3 class="footer-section-title">Redes Sociales</h3>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="#" class="social-btn" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="#" class="social-btn" aria-label="Twitter / X">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+        <a href="docs/portafolio.pdf" class="btn btn--primary" download style="margin-top:1.5rem; display:inline-flex;">
+          <i class="fa-solid fa-download"></i> Descargar Portafolio
+        </a>
+      </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 GUILLER SEBASTIAN LASSO RENDON. Diseñador y desarrollador.</p>
+      <a href="#inicio" class="back-to-top" aria-label="Volver al inicio">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- PDF.js (para renderizar PDFs como imágenes) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+  <!-- ========== JAVASCRIPT ========== -->
+  <script>
+    /* ── Navbar scroll effect ── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    /* ── Active nav link on scroll ── */
+    const sections = document.querySelectorAll('section[id], footer[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(l => l.classList.remove('active'));
+          const active = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+          if (active) active.classList.add('active');
+        }
+      });
+    }, { threshold: 0.4 });
+    sections.forEach(s => observer.observe(s));
+
+    /* ── Hamburger menu ── */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      const open = hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', false);
+      });
+    });
+
+    /* ── Reveal on scroll ── */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    /* ── Skill bar animation ── */
+    const skillObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.querySelectorAll('.skill-fill').forEach(bar => {
+            bar.classList.add('animate');
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    const skillsSection = document.getElementById('habilidades');
+    if (skillsSection) skillObserver.observe(skillsSection);
+
+    /* ── Smooth scroll ── */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    /* ── View certificates in modal ── */
+    const downloadBtn = document.getElementById('downloadCertsBtn');
+    const certModal = document.getElementById('certModal');
+    const certModalOverlay = document.getElementById('certModalOverlay');
+    const certModalClose = document.getElementById('certModalClose');
+    const certFileInput = document.getElementById('certFileInput');
+    const certUploadLabel = document.querySelector('.cert-upload-label');
+    const certSlides = document.getElementById('certSlides');
+    const certIndicators = document.getElementById('certIndicators');
+    const certNavPrev = document.getElementById('certNavPrev');
+    const certNavNext = document.getElementById('certNavNext');
+    const certCarouselSection = document.getElementById('certCarouselSection');
+    
+    let currentCertIndex = 0;
+    let uploadedCerts = [];
+
+    // Create image slide (from File)
+    const createImageSlide = (file, index) => {
+      const ext = (file.name || '').split('.').pop().toLowerCase();
+      if (ext === 'pdf') {
+        return createSlidesFromPdfFile(file, index);
+      }
+
+      const reader = new FileReader();
+      return new Promise((resolve) => {
+        reader.onload = (e) => {
+          const slide = document.createElement('div');
+          slide.className = 'cert-slide';
+          slide.setAttribute('data-index', index);
+
+          const img = document.createElement('img');
+          img.src = e.target.result;
+          img.style.cssText = 'width: 100%; height: 100%; object-fit: contain; border-radius: var(--radius-lg);';
+
+          slide.appendChild(img);
+          resolve([slide]);
+        };
+        reader.readAsDataURL(file);
+      });
+    };
+
+    // Render PDF ArrayBuffer into slides (one slide per page)
+    const createSlidesFromPdfArrayBuffer = async (arrayBuffer, startIndex = 0) => {
+      // Configure worker
+      if (window.pdfjsLib) {
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.worker.min.js';
+      }
+      const loadingTask = pdfjsLib.getDocument({ data: arrayBuffer });
+      const pdf = await loadingTask.promise;
+      const slides = [];
+      for (let p = 1; p <= pdf.numPages; p++) {
+        const page = await pdf.getPage(p);
+        const viewport = page.getViewport({ scale: 1.5 });
+        const canvas = document.createElement('canvas');
+        const context = canvas.getContext('2d');
+        canvas.width = viewport.width;
+        canvas.height = viewport.height;
+        await page.render({ canvasContext: context, viewport }).promise;
+        const dataUrl = canvas.toDataURL('image/png');
+
+        const slide = document.createElement('div');
+        slide.className = 'cert-slide';
+        slide.setAttribute('data-index', startIndex + (p - 1));
+        const img = document.createElement('img');
+        img.src = dataUrl;
+        img.style.cssText = 'width:100%; height:100%; object-fit:contain; border-radius: var(--radius-lg);';
+        slide.appendChild(img);
+        slides.push(slide);
+      }
+      return slides;
+    };
+
+    const createSlidesFromPdfFile = async (file, startIndex = 0) => {
+      const arrayBuffer = await file.arrayBuffer();
+      return createSlidesFromPdfArrayBuffer(arrayBuffer, startIndex);
+    };
+
+    const createSlidesFromPdfUrl = async (url, startIndex = 0) => {
+      const res = await fetch(url);
+      const arrayBuffer = await res.arrayBuffer();
+      return createSlidesFromPdfArrayBuffer(arrayBuffer, startIndex);
+    };
+
+    // Handle file input
+    const handleFileUpload = async (files) => {
+      const fileList = Array.from(files || []);
+      if (fileList.length === 0) return;
+
+      // Clear previous slides
+      certSlides.innerHTML = '';
+      certIndicators.innerHTML = '';
+      currentCertIndex = 0;
+      uploadedCerts = []; // will store slide elements
+
+      let slideIndex = 0;
+      for (let i = 0; i < fileList.length; i++) {
+        const slidesFromFile = await createImageSlide(fileList[i], slideIndex);
+        // createImageSlide returns an array of slides
+        for (let s = 0; s < slidesFromFile.length; s++) {
+          const slide = slidesFromFile[s];
+          // ensure data-index corresponds to slideIndex
+          slide.setAttribute('data-index', slideIndex);
+          certSlides.appendChild(slide);
+
+          const dot = document.createElement('button');
+          dot.className = 'cert-dot' + (slideIndex === 0 ? ' active' : '');
+          dot.setAttribute('data-index', slideIndex);
+          dot.addEventListener('click', () => goToCert(slideIndex));
+          certIndicators.appendChild(dot);
+
+          uploadedCerts.push(slide);
+          slideIndex++;
+        }
+      }
+
+      // Show carousel and hide upload
+      certUploadLabel.style.display = 'none';
+      certCarouselSection.style.display = 'block';
+      goToCert(0);
+    };
+
+    // File input change event
+    certFileInput.addEventListener('change', (e) => {
+      handleFileUpload(e.target.files);
+    });
+
+    // Drag and drop
+    certUploadLabel.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      certUploadLabel.style.background = 'rgba(34, 211, 238, 0.2)';
+    });
+
+    certUploadLabel.addEventListener('dragleave', () => {
+      certUploadLabel.style.background = 'transparent';
+    });
+
+    certUploadLabel.addEventListener('drop', (e) => {
+      e.preventDefault();
+      certUploadLabel.style.background = 'transparent';
+      const files = e.dataTransfer.files;
+      certFileInput.files = files;
+      handleFileUpload(files);
+    });
+
+    certUploadLabel.addEventListener('click', (e) => {
+      if (e.target === certUploadLabel || e.target.parentElement === certUploadLabel) {
+        certFileInput.click();
+      }
+    });
+
+    const goToCert = (index) => {
+      currentCertIndex = index;
+      certSlides.style.transform = `translateX(-${index * 100}%)`;
+      
+      document.querySelectorAll('.cert-dot').forEach((dot, i) => {
+        dot.classList.toggle('active', i === index);
+      });
+    };
+
+    const nextCert = () => {
+      if (uploadedCerts.length === 0) return;
+      currentCertIndex = (currentCertIndex + 1) % uploadedCerts.length;
+      goToCert(currentCertIndex);
+    };
+
+    const prevCert = () => {
+      if (uploadedCerts.length === 0) return;
+      currentCertIndex = (currentCertIndex - 1 + uploadedCerts.length) % uploadedCerts.length;
+      goToCert(currentCertIndex);
+    };
+
+    const openCertModal = () => {
+      // If there are no uploaded slides, load defaults from img/manifest.json or fallback to certificados.pdf
+      if (!certSlides || certSlides.children.length === 0) {
+        certSlides.innerHTML = '';
+        certIndicators.innerHTML = '';
+        (async () => {
+          let defaults = [];
+          try {
+            const res = await fetch('img/manifest.json');
+            if (res.ok) defaults = await res.json();
+          } catch (err) {
+            // ignore
+          }
+          if (!Array.isArray(defaults) || defaults.length === 0) {
+            defaults = ['certificados.pdf'];
+          }
+
+          let slideIndex = 0;
+          for (let i = 0; i < defaults.length; i++) {
+            const url = defaults[i];
+            const ext = url.split('.').pop().toLowerCase();
+            let slidesFromUrl = [];
+            if (ext === 'pdf') {
+              try {
+                slidesFromUrl = await createSlidesFromPdfUrl(url, slideIndex);
+              } catch (e) {
+                slidesFromUrl = [];
+              }
+            } else {
+              const slide = document.createElement('div');
+              slide.className = 'cert-slide';
+              slide.setAttribute('data-index', slideIndex);
+              const img = document.createElement('img');
+              img.src = url;
+              img.style.cssText = 'width:100%; height:100%; object-fit:contain; border-radius: var(--radius-lg);';
+              slide.appendChild(img);
+              slidesFromUrl = [slide];
+            }
+
+            for (let s = 0; s < slidesFromUrl.length; s++) {
+              const slide = slidesFromUrl[s];
+              slide.setAttribute('data-index', slideIndex);
+              certSlides.appendChild(slide);
+
+              const dot = document.createElement('button');
+              dot.className = 'cert-dot' + (slideIndex === 0 ? ' active' : '');
+              dot.setAttribute('data-index', slideIndex);
+              dot.addEventListener('click', () => goToCert(slideIndex));
+              certIndicators.appendChild(dot);
+
+              uploadedCerts.push(slide);
+              slideIndex++;
+            }
+          }
+
+          certUploadLabel.style.display = 'none';
+          certCarouselSection.style.display = 'block';
+          goToCert(0);
+        })();
+      }
+
+      certModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    };
+
+    const closeCertModal = () => {
+      certModal.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    };
+
+    if (downloadBtn) {
+      downloadBtn.addEventListener('click', openCertModal);
+    }
+
+    certModalClose.addEventListener('click', closeCertModal);
+    certModalOverlay.addEventListener('click', closeCertModal);
+    certNavNext.addEventListener('click', nextCert);
+    certNavPrev.addEventListener('click', prevCert);
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (certModal.classList.contains('active')) {
+        if (e.key === 'ArrowRight') nextCert();
+        if (e.key === 'ArrowLeft') prevCert();
+        if (e.key === 'Escape') closeCertModal();
+      }
+    });
+  </script>
+</body>
+</html>
