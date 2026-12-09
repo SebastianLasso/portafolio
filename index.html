@@ -14,7 +14,7 @@
   <!-- Font Awesome for icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
-  <link rel="stylesheet" href="styles.css?v=proyectos" />
+  <link rel="stylesheet" href="styles.css?v=credenciales" />
 </head>
 <body>
 
@@ -200,17 +200,49 @@
           </div>
 
           <!-- Certificaciones -->
-          <div class="hoja-card reveal reveal--delay-2">
+          <div class="hoja-card reveal reveal--delay-2" id="certificaciones">
             <div class="card-icon-wrap">
               <i class="fa-solid fa-certificate"></i>
             </div>
             <div class="card-title-wrapper">
               <h3 class="card-title">Certificaciones</h3>
-              <button class="btn-download-certs" id="downloadCertsBtn" title="Ver mis certificados">
+              <button class="btn-download-certs" id="downloadCertsBtn" title="Ver mis certificados" aria-label="Ver mis certificados">
                 <i class="fa-solid fa-eye"></i>
               </button>
             </div>
             <div class="cert-list">
+              <div class="cert-item">
+                <span class="cert-badge">2026</span>
+                <div class="credential-detail">
+                  <strong>FortiGate 7.6 Operator Self-Paced</strong>
+                  <small>Fortinet · Constancia de curso · 30 oct. 2026</small>
+                  <div class="credential-links"><a href="docs/credenciales/fortinet-nse-3.pdf">Ver PDF<span class="visually-hidden"> de FortiGate 7.6 Operator Self-Paced</span></a></div>
+                </div>
+              </div>
+              <div class="cert-item">
+                <span class="cert-badge">2026</span>
+                <div class="credential-detail">
+                  <strong>Fortinet NSE 2 Certified in Cybersecurity</strong>
+                  <small>Fortinet · 28 sep. 2026</small>
+                  <div class="credential-links"><a href="docs/credenciales/fortinet-nse-2.pdf">Ver PDF<span class="visually-hidden"> de Fortinet NSE 2 Certified in Cybersecurity</span></a></div>
+                </div>
+              </div>
+              <div class="cert-item">
+                <span class="cert-badge">2026</span>
+                <div class="credential-detail">
+                  <strong>Fortinet NSE 1 Certified in Cybersecurity</strong>
+                  <small>Fortinet · 16 sep. 2026</small>
+                  <div class="credential-links"><a href="docs/credenciales/fortinet-nse-1.pdf">Ver PDF<span class="visually-hidden"> de Fortinet NSE 1 Certified in Cybersecurity</span></a></div>
+                </div>
+              </div>
+              <div class="cert-item">
+                <span class="cert-badge">2026</span>
+                <div class="credential-detail">
+                  <strong>AWS Academy Cloud Security Foundations</strong>
+                  <small>AWS Academy · Insignia de formación · 20 horas · 28 feb. 2026</small>
+                  <div class="credential-links"><a href="docs/credenciales/aws-cloud-security-foundations.pdf">Ver PDF<span class="visually-hidden"> de AWS Academy Cloud Security Foundations</span></a> <a href="https://www.credly.com/go/CTjxEK8Q">Ver en Credly</a></div>
+                </div>
+              </div>
               <div class="cert-item">
                 <span class="cert-badge">2026</span>
                 <div>
@@ -250,93 +282,62 @@
       <div class="section-container">
         <div class="section-header reveal">
           <h2 class="section-title">Experiencia académica</h2>
-          <p class="section-subtitle">Proyectos y experiencias que han formado mi perfil</p>
+          <p class="section-subtitle">Proyectos y prácticas en la Universidad del Valle</p>
         </div>
 
         <div class="timeline">
-          <!-- Item 1 -->
-          <div class="timeline-item reveal">
-            <div class="timeline-dot"></div>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
             <div class="timeline-content">
               <div class="timeline-header">
                 <span class="timeline-year">2025</span>
-                <span class="timeline-type">Proyecto</span>
+                <span class="timeline-type">Proyecto académico</span>
               </div>
-              <h3>Sistema de Gestión de experiencias cafeteras</h3>
-              <p class="timeline-org">Proyecto de software — Técnico en Desarrollo</p>
-              <p class="timeline-desc">
-                Desarrollo de aplicación web para gestión de experiencias turisticas.
-              </p>
+              <h3>Sistema de gestión de experiencias cafeteras</h3>
+              <p class="timeline-org">Universidad del Valle</p>
+              <p class="timeline-desc">Modelé las entidades y reglas de negocio para organizar experiencias de turismo rural. También preparé una encuesta y presenté sus resultados con gráficas y tablas de frecuencia.</p>
               <div class="tech-tags">
-                <span class="tech-tag">HTML</span>
-                <span class="tech-tag">CSS</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">python</span>
+                <span class="tech-tag">Modelado de dominio</span>
+                <span class="tech-tag">Google Forms</span>
+                <span class="tech-tag">Análisis de datos</span>
               </div>
             </div>
-          </div>
+          </article>
 
-          <!-- Item 2 -->
-          <div class="timeline-item reveal reveal--delay-1">
-            <div class="timeline-dot"></div>
+          <article class="timeline-item reveal reveal--delay-1">
+            <div class="timeline-dot" aria-hidden="true"></div>
             <div class="timeline-content">
               <div class="timeline-header">
                 <span class="timeline-year">2025</span>
-                <span class="timeline-type">Proyecto</span>
+                <span class="timeline-type">Proyecto académico</span>
               </div>
-              <h3>Sistema de biblioteca </h3>
-              <p class="timeline-org">Proyecto de software — Técnico en Desarrollo</p>
-              <p class="timeline-desc">
-                Desarrollo de un sistema bibliotecario con python.
-              </p>
+              <h3>Sistema de biblioteca</h3>
+              <p class="timeline-org">Universidad del Valle</p>
+              <p class="timeline-desc">Apliqué programación orientada a objetos para representar la relación entre autores y libros y organizar los datos del sistema bibliotecario.</p>
               <div class="tech-tags">
-                <span class="tech-tag">mysql</span>
-                <span class="tech-tag">python</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">POO</span>
+                <span class="tech-tag">MySQL</span>
               </div>
             </div>
-          </div>
+          </article>
 
-          <!-- Item 3 -->
-          <div class="timeline-item reveal reveal--delay-2">
-            <div class="timeline-dot"></div>
+          <article class="timeline-item reveal reveal--delay-2">
+            <div class="timeline-dot" aria-hidden="true"></div>
             <div class="timeline-content">
               <div class="timeline-header">
-                <span class="timeline-year">2023</span>
-                <span class="timeline-type">Proyecto Personal</span>
+                <span class="timeline-type">Práctica de programación</span>
               </div>
-              <h3>Aplicación de Lista de Tareas</h3>
-              <p class="timeline-org">Proyecto Personal — GitHub</p>
-              <p class="timeline-desc">
-                App de productividad con almacenamiento local, filtros por prioridad, modo oscuro y diseño responsive. Primer proyecto completo publicado con GitHub Pages.
-              </p>
+              <h3>Gestor de productos de escritorio</h3>
+              <p class="timeline-org">Universidad del Valle</p>
+              <p class="timeline-desc">Implementé formularios para agregar, editar y eliminar productos. Cada registro incluía código, categoría, precio neto e IVA.</p>
               <div class="tech-tags">
-                <span class="tech-tag">HTML</span>
-                <span class="tech-tag">CSS</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">LocalStorage</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Tkinter</span>
+                <span class="tech-tag">CRUD</span>
               </div>
             </div>
-          </div>
-
-          <!-- Item 4 -->
-          <div class="timeline-item reveal reveal--delay-3">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <span class="timeline-year">2024</span>
-                <span class="timeline-type">Formación</span>
-              </div>
-              <h3>Inicio en Programación</h3>
-              <p class="timeline-org">Universidad del Valle / Colombia</p>
-              <p class="timeline-desc">
-                Primer acercamiento formal a la programación. Aprendizaje de lógica algorítmica, estructuras de datos básicas y fundamentos en programacion con python.
-              </p>
-              <div class="tech-tags">
-                <span class="tech-tag">Algoritmia</span>
-                <span class="tech-tag">Python básico</span>
-              </div>
-            </div>
-          </div>
+          </article>
         </div>
       </div>
     </section>
