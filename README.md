@@ -1,6 +1,6 @@
 # Portafolio de Sebastián Lasso
 
-Sitio personal en HTML y CSS con proyectos de desarrollo de software, formación y enlaces a contribuciones públicas.
+Sitio personal en HTML y CSS con proyectos web y móviles, enlaces a contribuciones públicas y la hoja de vida de un estudiante de Tecnología en Desarrollo de Software de la Universidad del Valle.
 
 [Ver el portafolio](https://sebastianlasso.github.io/portafolio/)
 
